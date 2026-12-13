@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Logo Seçenekleri — Ensar Yalçınöz</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#070707;color:#c9a24b;font-family:Montserrat,Arial,sans-serif;padding:48px 24px}
+h1{font-family:'Cormorant Garamond',serif;text-align:center;font-weight:600;letter-spacing:.2em;margin:0 0 6px;font-size:2.4rem}
+p.s{text-align:center;color:#8f8f8f;margin:0 0 40px;font-size:14px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1300px;margin:auto}
+.c{border:1px solid #2a2418;border-radius:16px;padding:26px 18px 20px;text-align:center;background:#0d0c0a;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.c.wide{grid-column:span 2}
+.c .art{width:100%;display:grid;place-items:center;min-height:300px}
+.c .art svg{width:300px;height:300px}
+.c.wide .art svg{width:600px;height:281px;max-width:100%}
+.c h3{font-weight:600;letter-spacing:.22em;font-size:12px;margin:14px 0 4px;color:#e9d9a6}
+.c small{color:#8f8f8f;font-size:12px}
+.old{max-width:1300px;margin:44px auto 0;color:#6d6656;font-size:12px;text-align:center}
+@media(max-width:900px){.g{grid-template-columns:1fr}.c.wide{grid-column:auto}}
+</style></head><body>
+<h1>LOGO SEÇENEKLERİ</h1><p class="s">Berber aletleriyle tasarlandı: makas, berber direği, ustura, tarak. Beğendiğini söyle, siteye geçirelim.</p>
+<div class="g">
+ <div class="c"><div class="art" data-src="logolar/1-makas-monogram.svg"></div><h3>1 — MAKAS MONOGRAM</h3><small>“Y” harfi açık bir makas</small></div>
+ <div class="c"><div class="art" data-src="logolar/1b-makas-monogram-ikon.svg"></div><h3>1B — İKON / PROFİL FOTOĞRAFI</h3><small>Instagram, WhatsApp, Google profili</small></div>
+ <div class="c"><div class="art" data-src="logolar/2-berber-diregi-rozet.svg"></div><h3>2 — BERBER DİREĞİ ROZETİ</h3><small>Klasik barber direği, E ┃ Y</small></div>
+ <div class="c"><div class="art" data-src="logolar/3-ustura-tarak-arma.svg"></div><h3>3 — USTURA &amp; TARAK ARMASI</h3><small>Çapraz ustura + tarak, taç, kurdele</small></div>
+ <div class="c wide" style="border-color:#c9a24b"><div class="art" data-src="logolar/4-makas-a-yazi.svg"></div><h3>4 — MAKASLI YAZI LOGOSU · SEÇİLDİ ✓</h3><small>ENSAR’daki “A” ters duran bir makas — tabela ve site başlığı için</small></div>
+</div>
+<p class="old">Eski taslaklar (sade monogram, kalkan, yazı damgası) masaüstündeki Ensar-Logolar klasöründe duruyor.</p>
+<script>
+// SVG'leri satır içine al (yazı tipleri yüklensin), id çakışmasın diye her birine ön ek ver
+document.querySelectorAll('.art').forEach(async (el,i)=>{
+  let t=await (await fetch(el.dataset.src)).text();
+  t=t.replace(/<style>[\s\S]*?<\/style>/,'');
+  t=t.replace(/id="([^"]+)"/g,`id="k${i}$1"`).replace(/url\(#([^)]+)\)/g,`url(#k${i}$1)`).replace(/href="#([^"]+)"/g,`href="#k${i}$1"`);
+  el.innerHTML=t;
+});
+</script>
+</body></html>

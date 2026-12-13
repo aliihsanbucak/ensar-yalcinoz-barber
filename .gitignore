@@ -1,0 +1,6 @@
+shots/
+node_modules/
+.firebase/
+*.log
+.DS_Store
+Thumbs.db

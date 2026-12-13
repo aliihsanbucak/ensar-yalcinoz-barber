@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // !!! Yayından önce: aşağıdaki e-postayı yöneticinin e-postasıyla değiştir !!!
+    function admin() {
+      return request.auth != null && request.auth.token.email == "BURAYA-YONETICI-EPOSTASI@gmail.com";
+    }
+
+    // Fiyat/saat ayarları: herkes okur, yalnız yönetici yazar
+    match /settings/{id} { allow read: if true; allow write: if admin(); }
+
+    // Dolu saatler: herkes görür, müşteri yalnız YENİ saat ekleyebilir (silemez/değiştiremez)
+    match /slots/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['date','time','aid','ts'])
+                    && request.resource.data.date is string && request.resource.data.time is string;
+      allow update, delete: if admin();
+    }
+
+    // Randevular: müşteri yalnız oluşturabilir, okuyamaz
+    match /appointments/{id} {
+      allow create: if admin() || (request.resource.data.name is string && request.resource.data.name.size() < 80
+                    && request.resource.data.phone is string && request.resource.data.phone.size() < 20
+                    && request.resource.data.source == 'web' && request.resource.data.status == 'bekliyor');
+      allow read, update, delete: if admin();
+    }
+
+    // Adisyon / tahsilat: yalnız yönetici
+    match /tickets/{id} { allow read, write: if admin(); }
+  }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#070707">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("ey_theme")||"altin"}catch(e){}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="EY Yönetim">
+<title>Yönetim — Ensar Yalçınöz</title>
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="adm">
+
+<!-- GİRİŞ -->
+<main class="login" id="login" hidden>
+  <form class="lbox" id="loginForm" autocomplete="on">
+    <img src="../assets/logo.svg" alt="" width="96" height="96">
+    <h1 class="gold">Yönetim</h1>
+    <p class="mut" id="loginHint"></p>
+    <div class="field" id="emailF"><label for="lEmail">E-posta</label><input id="lEmail" type="email" autocomplete="username"></div>
+    <div class="field"><label for="lPw" id="lPwLbl">Şifre</label><input id="lPw" type="password" autocomplete="current-password" required></div>
+    <p class="err" id="lErr" role="alert"></p>
+    <button class="btn solid" type="submit">Giriş Yap</button>
+    <button class="linkbtn" type="button" id="forgot" hidden>PIN'imi unuttum</button>
+    <a class="back" href="../">← Siteye dön</a>
+  </form>
+</main>
+
+<!-- PANEL -->
+<div id="app" hidden>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand"><img src="../assets/logo.svg" alt="" width="40" height="40"><b>Yönetim</b></div>
+      <nav class="atabs" id="atabs" role="tablist">
+        <button role="tab" data-t="bugun" aria-selected="true">Randevular</button>
+        <button role="tab" data-t="adisyon" aria-selected="false">Adisyonlar <i id="openCount" class="badge" hidden></i></button>
+        <button role="tab" data-t="tahsilat" aria-selected="false">Tahsilat</button>
+        <button role="tab" data-t="ayar" aria-selected="false">Ayarlar</button>
+      </nav>
+      <div class="tright">
+        <div class="theme-sw" role="group" aria-label="Tema">
+          <button data-t="altin" aria-label="Altın tema" title="Altın tema" aria-pressed="true"></button>
+          <button data-t="acik" aria-label="Açık tema" title="Açık tema" aria-pressed="false"></button>
+          <button data-t="koyu" aria-label="Koyu tema" title="Koyu tema" aria-pressed="false"></button>
+        </div>
+        <a class="btn sm" href="../" target="_blank">Siteyi gör</a><button class="btn sm" id="logout">Çıkış</button></div>
+    </div>
+  </header>
+  <div class="demo-note" id="demoNote" hidden>DEMO MODU: veriler yalnızca bu tarayıcıda. Gerçek kullanım için Firebase bağla (README-TESLIM.md).</div>
+
+  <main class="wrap pane" id="pane"></main>
+</div>
+
+<!-- DİYALOGLAR -->
+<dialog id="dlg"><form method="dialog" id="dlgBody"></form></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/admin.js"></script>
+</body>
+</html>

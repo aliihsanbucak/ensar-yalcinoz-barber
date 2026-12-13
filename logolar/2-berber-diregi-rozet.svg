@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ensar Yalçınöz — berber direği rozeti"><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Montserrat:wght@500;600&amp;display=swap');</style><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbecb5"/><stop offset=".32" stop-color="#d9b25c"/><stop offset=".58" stop-color="#a8822f"/><stop offset=".8" stop-color="#ecd089"/><stop offset="1" stop-color="#8a6a22"/></linearGradient></defs>
+  <defs><pattern id="st2" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><rect width="9" height="18" fill="url(#g2)"/></pattern>
+  <path id="top2" d="M50 200A150 150 0 0 1 350 200"/><path id="bot2" d="M38 200A162 162 0 0 0 362 200"/>
+  <clipPath id="pc2"><rect x="186" y="134" width="28" height="132" rx="4"/></clipPath></defs>
+  <circle cx="200" cy="200" r="194" fill="#0a0a0a" stroke="url(#g2)" stroke-width="4"/>
+  <circle cx="200" cy="200" r="184" fill="none" stroke="url(#g2)" stroke-width="1"/>
+  <circle cx="200" cy="200" r="132" fill="#0e0c08" stroke="url(#g2)" stroke-width="2"/>
+  <circle cx="200" cy="200" r="125" fill="none" stroke="url(#g2)" stroke-width=".7" stroke-dasharray="1.5 4"/>
+  <text font-family="'Cormorant Garamond',Georgia,serif" font-weight="700" font-size="27" letter-spacing="6" fill="url(#g2)"><textPath href="#top2" startOffset="50%" text-anchor="middle">ENSAR YALÇINÖZ</textPath></text>
+  <text font-family="Montserrat,Arial,sans-serif" font-weight="600" font-size="13" letter-spacing="7" fill="#c9a24b"><textPath href="#bot2" startOffset="50%" text-anchor="middle">BARBER · KARTAL</textPath></text>
+  <path d="M30 200l8-8 8 8-8 8zM354 200l8-8 8 8-8 8z" fill="url(#g2)"/>
+  <!-- direk -->
+  <circle cx="200" cy="112" r="9" fill="url(#g2)"/>
+  <rect x="181" y="122" width="38" height="12" rx="3" fill="url(#g2)"/>
+  <rect x="186" y="134" width="28" height="132" fill="#0a0a0a"/>
+  <rect x="150" y="100" width="100" height="200" fill="url(#st2)" clip-path="url(#pc2)"/>
+  <rect x="183" y="134" width="34" height="132" rx="6" fill="none" stroke="url(#g2)" stroke-width="1.6"/>
+  <rect x="181" y="266" width="38" height="12" rx="3" fill="url(#g2)"/>
+  <path d="M188 278h24l-5 10h-14z" fill="url(#g2)"/>
+  <text x="128" y="232" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-weight="600" font-size="92" fill="url(#g2)">E</text>
+  <text x="272" y="232" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-weight="600" font-size="92" fill="url(#g2)">Y</text></svg>
