@@ -2,7 +2,7 @@
   "firestore": { "rules": "firestore.rules" },
   "hosting": {
     "public": ".",
-    "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "shots/**", "README-TESLIM.md", "firestore.rules", "logo-secenekleri.html"],
+    "ignore": ["firebase.json", ".firebaserc", ".git", ".git/**", "**/.*", "**/.*/**", "**/node_modules/**", "shots/**", "README-TESLIM.md", "firestore.rules", "logo-secenekleri.html"],
     "headers": [
       { "source": "/yonetim/**", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
     ]

@@ -44,6 +44,12 @@ Bu, **yayında kullanılmamalı** — müşterinin randevusu berbere ulaşmaz. �
 6. `/yonetim/` adresinden PIN ile gir; **Ayarlar → Kaydet** de (ilk ayar belgesi oluşur).
 7. Test: siteden randevu al → panelde görünmeli.
 
+## Şu anki durum (13 Aralık 2026)
+- **Canlı site:** https://ensar-yalcinoz-berber.web.app (Firebase Hosting, ücretsiz) — panel: `/yonetim/`
+- Firebase projesi `ensar-yalcinoz-berber` bağlı; Firestore (europe-west3) ve güvenlik kuralları yayında.
+- Güncelleme yayınlamak: proje klasöründe `npx firebase-tools deploy --only hosting`
+- Kodlar: github.com/aliihsanbucak/ensar-yalcinoz-barber
+
 ## Yayınlama + alan adı (domain)
 **En kolayı: Firebase Hosting (ücretsiz)**
 ```
@@ -62,11 +68,11 @@ Alan adı (.com ~ yılda 10–15 $, .com.tr daha ucuz) Natro, GoDaddy, Cloudflar
 - Hizmet süreleri (saç 45, sakal 30, saç+sakal 75 dk) `config.js` → `sureler` içinden değişir.
 
 ## Yayın öncesi kontrol listesi
-- [ ] `config.js` → `firebase` dolu ve `adminEmail` yazılı
-- [ ] `firestore.rules` yönetici e-postası değişti ve **Publish** edildi
+- [x] `config.js` → `firebase` dolu ve `adminEmail` yazılı
+- [x] `firestore.rules` yönetici e-postası değişti ve **Publish** edildi
 - [ ] Authentication'da yalnız yönetici kullanıcısı var
 - [x] Adres (Esentepe, Anayurt Cd. 22/A, Kartal), harita linki ve Instagram işlendi
-- [ ] `index.html` → `og:image` adresini tam alan adıyla yaz (örn. `https://alanadi.com/assets/og.png`), WhatsApp önizlemesi için
+- [x] `index.html` → `og:image` adresini tam alan adıyla yaz (web.app; domain alınırsa güncelle) (örn. `https://alanadi.com/assets/og.png`), WhatsApp önizlemesi için
 - [ ] Panelden Ayarlar'ı bir kez kaydet; çalışma saatleri/kapalı günler doğru
 - [ ] Telefondan siteyi dene (randevu al → panelde gör → adisyon → tahsilat)
 
