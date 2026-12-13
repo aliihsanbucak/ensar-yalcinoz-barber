@@ -129,7 +129,7 @@
       ]);
       this.fs = fs; this.au = au;
       this.app = app.initializeApp(FB);
-      this.db = fs.getFirestore(this.app);
+      this.db = C.firestoreDb ? fs.getFirestore(this.app, C.firestoreDb) : fs.getFirestore(this.app);
       this.auth = au.getAuth(this.app);
     },
     async getSettings() {

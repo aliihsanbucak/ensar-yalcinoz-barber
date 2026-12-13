@@ -3,7 +3,7 @@ service cloud.firestore {
   match /databases/{database}/documents {
     // !!! Yayından önce: aşağıdaki e-postayı yöneticinin e-postasıyla değiştir !!!
     function admin() {
-      return request.auth != null && request.auth.token.email == "BURAYA-YONETICI-EPOSTASI@gmail.com";
+      return request.auth != null && request.auth.token.email == "ensaryalcinoz9@gmail.com";
     }
 
     // Fiyat/saat ayarları: herkes okur, yalnız yönetici yazar

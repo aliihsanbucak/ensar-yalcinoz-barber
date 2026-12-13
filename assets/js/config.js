@@ -50,7 +50,14 @@ window.BERBER_CONFIG = {
      "demo modu"nda çalışır: veri yalnız o tarayıcıda durur.
      Kurulum: README-TESLIM.md → "Firebase kurulumu"
      ---------------------------------------------------------- */
-  firebase: null,
+  firebase: {
+    apiKey: "AIzaSyD0rpv_KwQjslwHIPL8ykhHvjASlOIl1uk",
+    authDomain: "ensar-yalcinoz-berber.firebaseapp.com",
+    projectId: "ensar-yalcinoz-berber",
+    storageBucket: "ensar-yalcinoz-berber.firebasestorage.app",
+    messagingSenderId: "732862921398",
+    appId: "1:732862921398:web:e3828084e5dbb06ac3c417"
+  },
   /* Örnek:
   firebase: {
     apiKey: "...", authDomain: "...", projectId: "...",
@@ -60,7 +67,10 @@ window.BERBER_CONFIG = {
 
   /* Yönetici e-postası (Firebase Authentication'da oluşturulan kullanıcı).
      Doluysa panele yalnız PIN ile girilir; PIN = o kullanıcının şifresi (en az 6 hane). */
-  adminEmail: "",
+  adminEmail: "ensaryalcinoz9@gmail.com",
+
+  /* Firestore veritabanı kimliği. Boşsa "(default)" kullanılır. */
+  firestoreDb: "",
 
   /* Demo modunda ilk PIN. Panel → Ayarlar → "PIN değiştir" ile değişir. */
   demoPin: "1234"
