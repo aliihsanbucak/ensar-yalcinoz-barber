@@ -32,8 +32,8 @@ window.BERBER_CONFIG = {
 
   /* Çalışma saatleri */
   saatler: {
-    acilis: "10:00",
-    kapanis: "21:00",
+    acilis: "09:00",
+    kapanis: "20:00",
     dilim: 30,                // dakika
     kapaliGunler: [0],        // 0 = Pazar, 1 = Pazartesi ... 6 = Cumartesi
     gunSayisi: 14             // müşteri kaç gün ilerisine randevu alabilir
